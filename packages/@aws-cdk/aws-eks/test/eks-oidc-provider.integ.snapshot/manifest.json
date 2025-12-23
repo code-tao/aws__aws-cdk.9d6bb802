@@ -1,0 +1,72 @@
+{
+  "version": "20.0.0",
+  "artifacts": {
+    "Tree": {
+      "type": "cdk:tree",
+      "properties": {
+        "file": "tree.json"
+      }
+    },
+    "oidc-provider-integ-test": {
+      "type": "aws:cloudformation:stack",
+      "environment": "aws://unknown-account/unknown-region",
+      "properties": {
+        "templateFile": "oidc-provider-integ-test.template.json",
+        "validateOnSynth": false
+      },
+      "metadata": {
+        "/oidc-provider-integ-test": [
+          {
+            "type": "aws:cdk:asset",
+            "data": {
+              "path": "asset.6ab933fef8287aa68b07e03ff5482c57ef5598eed084f73702c38169f9562372",
+              "id": "6ab933fef8287aa68b07e03ff5482c57ef5598eed084f73702c38169f9562372",
+              "packaging": "zip",
+              "sourceHash": "6ab933fef8287aa68b07e03ff5482c57ef5598eed084f73702c38169f9562372",
+              "s3BucketParameter": "AssetParameters6ab933fef8287aa68b07e03ff5482c57ef5598eed084f73702c38169f9562372S3Bucket16922C76",
+              "s3KeyParameter": "AssetParameters6ab933fef8287aa68b07e03ff5482c57ef5598eed084f73702c38169f9562372S3VersionKey82208710",
+              "artifactHashParameter": "AssetParameters6ab933fef8287aa68b07e03ff5482c57ef5598eed084f73702c38169f9562372ArtifactHashF9C15876"
+            }
+          }
+        ],
+        "/oidc-provider-integ-test/NoClientsNoThumbprint/Resource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "NoClientsNoThumbprint8BF1533F"
+          }
+        ],
+        "/oidc-provider-integ-test/Custom::AWSCDKOpenIdConnectProviderCustomResourceProvider/Role": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomAWSCDKOpenIdConnectProviderCustomResourceProviderRole517FED65"
+          }
+        ],
+        "/oidc-provider-integ-test/Custom::AWSCDKOpenIdConnectProviderCustomResourceProvider/Handler": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomAWSCDKOpenIdConnectProviderCustomResourceProviderHandlerF2C543E0"
+          }
+        ],
+        "/oidc-provider-integ-test/AssetParameters/6ab933fef8287aa68b07e03ff5482c57ef5598eed084f73702c38169f9562372/S3Bucket": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AssetParameters6ab933fef8287aa68b07e03ff5482c57ef5598eed084f73702c38169f9562372S3Bucket16922C76"
+          }
+        ],
+        "/oidc-provider-integ-test/AssetParameters/6ab933fef8287aa68b07e03ff5482c57ef5598eed084f73702c38169f9562372/S3VersionKey": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AssetParameters6ab933fef8287aa68b07e03ff5482c57ef5598eed084f73702c38169f9562372S3VersionKey82208710"
+          }
+        ],
+        "/oidc-provider-integ-test/AssetParameters/6ab933fef8287aa68b07e03ff5482c57ef5598eed084f73702c38169f9562372/ArtifactHash": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AssetParameters6ab933fef8287aa68b07e03ff5482c57ef5598eed084f73702c38169f9562372ArtifactHashF9C15876"
+          }
+        ]
+      },
+      "displayName": "oidc-provider-integ-test"
+    }
+  }
+}
